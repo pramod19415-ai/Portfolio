@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pramod Tandale, aspiring software developer</title>
+<meta name="description" content="Portfolio of Pramod Tandale, a BCA student from Ahilyanagar building Android apps: PartKart, ECHO and a field-work study on local mobile parts shops.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--ink:#eaf0ff;--muted:#9aa7c7;--yellow:#ffc933;--navy:#0b1020;--glass:rgba(255,255,255,.06);--edge:rgba(255,255,255,.14);--line:rgba(255,255,255,.1);--shadow:0 14px 44px rgba(0,0,0,.45);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;min-height:100vh;background:#0b1020;color:var(--ink);font:400 16px/1.65 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+/* floating colour behind the glass */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;will-change:transform}
+.b1{width:48vmax;height:48vmax;left:-14vmax;top:-12vmax;background:#2a52e8;animation:d1 24s ease-in-out infinite alternate}
+.b2{width:40vmax;height:40vmax;right:-12vmax;top:20vh;background:#6b3df0;animation:d2 28s ease-in-out infinite alternate}
+.b3{width:34vmax;height:34vmax;left:18vw;bottom:-16vmax;background:#e8a317;opacity:.38;animation:d3 32s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(14vmax,16vmax) scale(1.18)}}
+@keyframes d2{to{transform:translate(-16vmax,-10vmax) scale(1.12)}}
+@keyframes d3{to{transform:translate(12vmax,-12vmax) scale(1.2)}}
+
+/* liquid glass */
+.glass{position:relative;background:var(--glass);border:1px solid var(--edge);border-radius:26px;-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(255,255,255,.05)}
+.glass::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .5s ease;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.14),transparent 65%)}
+.glass:hover::before{opacity:1}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(20,28,52,.92)}}
+
+/* gentle reveal */
+.rv{transition:opacity .9s ease var(--d,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease}
+.js .rv{opacity:0;translate:0 20px}
+.js .rv.in{opacity:1;translate:0 0}
+
+.wrap{max-width:780px;margin:0 auto;padding:0 18px 56px}
+nav{position:sticky;top:calc(12px + env(safe-area-inset-top,0px));z-index:10;margin-top:calc(14px + env(safe-area-inset-top,0px));display:flex;justify-content:center;flex-wrap:wrap;gap:4px 6px;padding:8px 12px;border-radius:999px}
+nav a{padding:6px 12px;border-radius:999px;font-size:.92rem;font-weight:600;text-decoration:none;transition:background .3s ease,color .3s ease}
+nav a:hover{background:rgba(255,201,51,.18);color:var(--yellow)}
+
+.hero{margin-top:28px;padding:clamp(24px,6vw,44px)}
+h1{margin:0 0 12px;font-size:clamp(2.4rem,10vw,4.2rem);line-height:1;font-weight:800;letter-spacing:-.035em}
+.lead{margin:0 0 24px;max-width:56ch;font-size:1.1rem;color:var(--muted)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0}
+dt{font-weight:600;color:var(--muted)}
+dd{margin:0}
+.hero dl{padding-top:20px;border-top:1px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid var(--edge);box-shadow:0 4px 14px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.2);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+.btn.main{background:linear-gradient(180deg,#ffd75a,#ffc02a);border-color:#ffe08a;color:var(--navy);box-shadow:0 6px 22px rgba(255,190,40,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+
+h2{margin:60px 0 18px;font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
+p{max-width:64ch;margin:0 0 14px}
+.card{padding:26px 24px;margin-bottom:18px}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 56px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.28)}
+h3{margin:0 0 2px;font-size:1.3rem;font-weight:800;letter-spacing:-.015em}
+.sub{margin:0 0 12px;color:var(--muted)}
+.badge{display:inline-block;margin-bottom:14px;padding:3px 12px;border-radius:999px;background:rgba(255,201,51,.16);border:1px solid rgba(255,201,51,.35);color:#ffd75a;font-size:.82rem;font-weight:600}
+.card dl{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:6px;max-width:64ch}
+li::marker{color:var(--yellow)}
+
+.panel{padding:24px}
+.grp+.grp{margin-top:18px}
+.grp h3{font-size:1rem;margin-bottom:8px;color:var(--muted);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--edge);font-size:.93rem;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.chips span:hover{transform:translateY(-2px)}
+.chips .now{background:rgba(255,201,51,.16);border-color:rgba(255,201,51,.4);color:#ffd75a}
+footer{margin-top:56px;text-align:center;color:var(--muted);font-size:.9rem}
+
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.js .rv{opacity:1;translate:0 0}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="wrap">
+
+<nav class="glass" aria-label="Sections">
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header class="glass hero rv">
+<h1>Pramod Tandale</h1>
+<p class="lead">I turn everyday problems into working Android apps. I build with AI as my coding partner, and I’m learning Java and Kotlin so I can understand every line I ship.</p>
+<dl>
+<dt>Role</dt><dd>BCA student, aspiring software developer</dd>
+<dt>Based in</dt><dd>Chas, Ahilyanagar, Maharashtra, India</dd>
+<dt>Built</dt><dd>PartKart (shop ordering app), ECHO (private messenger)</dd>
+<dt>Learning</dt><dd>Java, Kotlin</dd>
+<dt>Looking for</dt><dd>Internships, part-time or remote IT work, entry-level roles</dd>
+</dl>
+<div class="btns">
+<a class="btn main" href="https://github.com/pramod19415-ai">See my GitHub</a>
+<a class="btn" href="mailto:pramod19415@gmail.com">Email me</a>
+</div>
+</header>
+
+<section id="about">
+<h2 class="rv">How I build</h2>
+<p class="rv" style="--d:.1s">Both of my Android apps were built with AI-assisted coding, often called “vibe coding”. I’m open about that. My part is deciding what to build and why, directing the AI, testing on real phones, and shipping builds with Git and GitHub Actions. Java and Kotlin are what I’m learning next, so I can read, change and own the code myself.</p>
+</section>
+
+<section id="projects">
+<h2 class="rv">Projects</h2>
+
+<article class="glass card rv">
+<h3>PartKart</h3>
+<p class="sub">Ordering app for a local mobile parts shop</p>
+<span class="badge">Built with AI assistance</span>
+<dl>
+<dt>Platform</dt><dd>Native Android</dd>
+<dt>Stack</dt><dd>Java, Firebase (Authentication, Firestore, Cloud Storage, Cloud Messaging)</dd>
+<dt>Testing</dt><dd>29 test cases on a physical phone and an emulator, all passing after fixes</dd>
+</dl>
+<ul>
+<li>One app with two workspaces: customers browse and order, and the shop owner manages products, stock and delivery PIN codes.</li>
+<li>Customers sign in with a phone OTP, search and filter products, and pay by UPI or Cash on Delivery.</li>
+<li>The owner gets an instant push alert for every new order.</li>
+<li>A Firestore transaction stops two customers from buying the last item, and role-based security rules keep each workspace separate.</li>
+</ul>
+</article>
+
+<article class="glass card rv">
+<h3>ECHO</h3>
+<p class="sub">Privacy-focused Android messenger for a private circle of close friends</p>
+<span class="badge">Built with AI assistance</span>
+<dl>
+<dt>Status</dt><dd>In development, version 0.6.0</dd>
+<dt>Testing</dt><dd>In phases, on real Android phones</dd>
+<dt>Builds</dt><dd>Cloud builds with GitHub Actions</dd>
+</dl>
+<ul>
+<li>Receiver-controlled notifications: the person receiving a message decides what its notification shows.</li>
+<li>Next on the roadmap: proper icons, forward secrecy for messages, and customisable profiles (photo, about, status, links, interests).</li>
+</ul>
+</article>
+
+<article class="glass card rv">
+<h3>Field Work Study</h3>
+<p class="sub">Digitizing local mobile parts shops</p>
+<dl>
+<dt>Course</dt><dd>SPPU CA-231-FP, group project</dd>
+<dt>Method</dt><dd>Survey of 50 customers, interviews with 3 shop owners</dd>
+<dt>Analysis</dt><dd>Percentage analysis and SWOT/SWOC</dd>
+</dl>
+<ul>
+<li>74% of customers had found an item out of stock.</li>
+<li>92% were open to using a local shop app.</li>
+<li>Proposed a customer-and-seller ordering app with paper wireframes and an order flow.</li>
+</ul>
+</article>
+</section>
+
+<section id="skills">
+<h2 class="rv">Skills</h2>
+<div class="glass panel rv">
+<div class="grp"><h3>Foundations</h3><div class="chips"><span>C</span><span>C++</span><span>Python</span><span>HTML</span><span>CSS</span></div></div>
+<div class="grp"><h3>Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Firebase</span><span>Arch Linux</span><span>Windows</span></div></div>
+<div class="grp"><h3>Practice</h3><div class="chips"><span>AI-assisted app building</span><span>Testing on real phones</span></div></div>
+<div class="grp"><h3>Learning now</h3><div class="chips"><span class="now">Java (Android)</span><span class="now">Kotlin</span></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2 class="rv">Education</h2>
+<div class="glass panel rv">
+<dl>
+<dt>Degree</dt><dd>Bachelor of Computer Applications (BCA), currently in SYBCA</dd>
+<dt>College</dt><dd>Adsul Computer and Management Institute (ACMI), Chas, Ahilyanagar, SPPU</dd>
+<dt>Results</dt><dd>FYBCA Semester 1: 8.73 SGPA. Semester 2: 8.09 SGPA.</dd>
+<dt>Role</dt><dd>College student representative (Vidyarthi Pratinidhi)</dd>
+<dt>Languages</dt><dd>Marathi, Hindi, English</dd>
+</dl>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="rv">Contact</h2>
+<div class="glass panel rv">
+<p>I’m looking for part-time or remote IT work, internships and entry-level roles where I can work on real projects and learn fast.</p>
+<div class="btns" style="margin-top:6px">
+<a class="btn main" href="mailto:pramod19415@gmail.com">pramod19415@gmail.com</a>
+<a class="btn" href="https://github.com/pramod19415-ai">github.com/pramod19415-ai</a>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Pramod Tandale</footer>
+</div>
+
+<script>
+(function () {
+  var items = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+  document.querySelectorAll('.glass').forEach(function (g) {
+    g.addEventListener('pointermove', function (e) {
+      var r = g.getBoundingClientRect();
+      g.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      g.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+})();
+</script>
+</body>
+</html>
